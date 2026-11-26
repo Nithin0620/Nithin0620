@@ -1,6 +1,3 @@
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-<h1 align="center">😎Hello there!<img src="Hi.gif" width="40px" height="40px" style="max-width: 10%;"></h1>
-
 <!-- <h3 align="center"> An aspiring web developer from India</h3>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Working+on+various+projects+...+;Fixing+bugs+..+;Lets+catch+up,+connect+with++me+on+Linkedin)](https://git.io/typing-svg) -->
@@ -92,6 +89,10 @@
 
   <li>🗃️ <strong><a href="https://github.com/repowise-dev/repowise/pull/2018">Repowise</a></strong> - fix(generation): emit file pages for test infrastructure, fixtures, and e2e helpers (#1497)
   (by <a href="https://github.com/repowise-dev"><img alt="Repowise" src="https://img.shields.io/badge/Repowise-blue"></a>)</li>
+
+  <li>⚙️ <strong><a href="https://github.com/n8n-io/nod/pull/1296">n8n</a></strong> - fix(privacy): redact secret fields across text and structured data- #1296⁠
+  (by <a href="https://github.com/n8n-io"><img alt="n8n" src="https://img.shields.io/badge/n8n-io"></a>)</li>
+
 
   
 
