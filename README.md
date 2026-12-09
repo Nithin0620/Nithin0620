@@ -129,61 +129,27 @@ Exploring software engineering through projects, experiments, and ideas.
 
 </div>
 
-# Projects
+## Curated Projects
 
-## 📄 Workflow
-# ⚡ Workflow – Automation Platform
-
-Build workflows. Automate tasks. Ship faster.
-
-🔗 [Live Preview](https://workflow.ssh.net.in)
-
-
----
-
-## 📄 CodeProof
-# 🚀 CodeProof – AI Code Analyzer
-
-Write code. Validate logic. Ship with confidence.
-
-🔗 [Live Preview](https://code-proof.vercel.app/)
-
----
-
-## 📄 StudyNotion
-# 🚀 StudyNotion – AI-Powered EdTech Platform
-
-Learn. Teach. Scale knowledge.
-
-🔗 [Live Preview](https://major-project-study-notion.vercel.app/)
-
----
-
-
-## 📄 Dwello
-# 🏠 Dwello – Real Estate Platform
-
-Discover properties. Explore spaces. Find your place.
-
----
-
-## 📄 Atlas
-# 🌐 Atlas – AI-Powered Platform
-
-🔗 [Live Preview](https://atlas.ssh.net.in)
-
-
-Explore data. Discover insights. Make better decisions.
-
----
-
-# Upcoming Project
-
-## 🚀 TripTally – AI-Powered Travel Planner
-
-Plan smarter. Track expenses. Travel together.
-
-🔗 [Live Preview](https://trip-tally-seven.vercel.app/)
+- **[ssh.net.in](https://github.com/Nithin0620/landing)** — Personal website showcasing my projects, development work, and digital presence. · [Live](https://ssh.net.in)
+- **[Workflow](https://github.com/Nithin0620/workflow)** — Real-time collaboration platform with Kanban boards, discussions, GitHub integration, and live cursors. · [Live](https://workflow.ssh.net.in)
+- **[TripTally](https://github.com/Nithin0620/TripTally)** — Collaborative trip planner with AI-generated itineraries, interactive maps, and group expense tracking. · [Live](https://triptally.ssh.net.in)
+- **[Lexis](https://github.com/Nithin0620/Lexis)** — AI-powered voice collaboration platform with real-time group conversations, meeting summaries, and action items. · [GitHub](https://github.com/Nithin0620/Lexis)
+- **[Keyzen](https://github.com/Nithin0620/keyzen)** — Secrets manager with encrypted storage, permission-controlled APIs, and runtime secret injection. · [Live](https://keyzen.ssh.net.in)
+- **[Atlas](https://github.com/Nithin0620/atlas)** — Cross-platform AI learning assistant with real-time voice mentorship and spaced-repetition flashcards. · [Live](https://atlas.ssh.net.in)
+- **[Web2MCP](https://github.com/Nithin0620/web2mcp)** — Converts websites into live, verified Model Context Protocol tools for AI agents. · [Live](https://web2mcp.ssh.net.in)
+- **[IssuePilot](https://github.com/Nithin0620/jev-issuePilot)** — AI-powered GitHub issue triage with automated classification, severity scoring, and escalation detection. · [Live](https://issuepilot.ssh.net.in)
+- **[DBNodesFS](https://github.com/Nithin0620/DBNodesFS)** — Distributed file storage system with replicated nodes, automated recovery, and semantic file retrieval. · [Live](https://dbnodesfs.ssh.net.in)
+- **[GetItDone](https://github.com/Nithin0620/GetItDone)** — Productivity workspace with task management, Pomodoro sessions, analytics, notes, and Google Calendar sync. · [Live](https://getitdone.ssh.net.in)
+- **[Bloggr](https://github.com/Nithin0620/Bloggr)** — Full-stack blogging platform with real-time chat, social interactions, notifications, and AI-powered content tools. · [Live](https://bloggr.ssh.net.in)
+- **[MemoLM](https://github.com/Nithin0620/memoLM)** — OpenAI-compatible LLM gateway with semantic caching, response validation, and safety-aware cache reuse. · [Live](https://memolm.ssh.net.in)
+- **[EduSahayak](https://github.com/Nithin0620/edu-sahayak)** — AI-powered educational platform with personalized learning resources and collaborative study experiences. · [Live](https://edu-sahayak-tawny.vercel.app/)
+- **[CreatePoll](https://github.com/Nithin0620/CreatePoll)** — Shareable polling platform with multiple question types, anonymous voting, and real-time results. · [Live](https://createpoll.ssh.net.in)
+- **[LoadCheck](https://github.com/Nithin0620/loadTest)** — HTTP load testing platform with Grafana k6 execution and real-time SSE performance monitoring. · [Live](https://benchly.ssh.net.in)
+- **[Pulse](https://github.com/Nithin0620/Pulse)** — Multilingual health management platform with AI-powered medication tracking and family coordination. · [Live](https://pulse.ssh.net.in)
+- **[VideoToAudio Microservices](https://github.com/Nithin0620/VideoToAudio-Microservices-App)** — Distributed video-to-audio conversion using Python microservices, RabbitMQ, Docker, and Kubernetes on AWS EKS. · [GitHub](https://github.com/Nithin0620/VideoToAudio-Microservices-App)
+- **[FundCrypto](https://github.com/Nithin0620/FundCrypto)** — Decentralized crowdfunding application supporting blockchain-based campaigns, donations, and withdrawals. · [GitHub](https://github.com/Nithin0620/FundCrypto)
+- **[AnonBoard](https://github.com/Nithin0620/AnonBoard)** — Smart contract development project built with Solidity and Hardhat. · [GitHub](https://github.com/Nithin0620/AnonBoard)
 
 <!--
 ## LeetCode:
